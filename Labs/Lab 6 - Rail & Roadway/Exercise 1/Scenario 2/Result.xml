@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-02T20:14:14.016749-05:00 by Eclipse SUMO GUI 1.27.1
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="C:\Users\nicoj\Documents\Repositories\4SC3\Labs\Lab 6 - Rail &amp; Roadway\Exercise 1\Scenario 2\Exercise1.net.xml"/>
+        <route-files value="C:\Users\nicoj\Documents\Repositories\4SC3\Labs\Lab 6 - Rail &amp; Roadway\Exercise 1\Scenario 2\Exercise1.rou.xml"/>
+        <additional-files value="C:\Users\nicoj\Documents\Repositories\4SC3\Labs\Lab 6 - Rail &amp; Roadway\Exercise 1\Scenario 2\Exercise1.add.xml"/>
+    </input>
+
+    <output>
+        <stop-output value="C:\Users\nicoj\Documents\Repositories\4SC3\Labs\Lab 6 - Rail &amp; Roadway\Exercise 1\Scenario 2\../../../../../../../Downloads/Result.xml"/>
+    </output>
+
+</sumoConfiguration>
+-->
+
+<stops xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/stopinfo_file.xsd">
+    <stopinfo id="f_0.0" type="DEFAULT_RAILTYPE" lane="E0_0" pos="500.00" parking="0" started="38.00" ended="89.00" delay="0.00" busStop="S1" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.1" type="DEFAULT_RAILTYPE" lane="E0_0" pos="500.00" parking="0" started="159.00" ended="209.00" delay="0.00" busStop="S1" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.0" type="DEFAULT_RAILTYPE" lane="E1_0" pos="500.00" parking="0" started="160.00" ended="390.00" delay="200.00" busStop="S2" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.0" type="DEFAULT_RAILTYPE" lane="E2_0" pos="500.00" parking="0" started="461.00" ended="491.00" delay="200.00" busStop="S3" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.2" type="DEFAULT_RAILTYPE" lane="E0_0" pos="500.00" parking="0" started="493.00" ended="523.00" delay="194.00" busStop="S1" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.0" type="DEFAULT_RAILTYPE" lane="E3_0" pos="500.00" parking="0" started="562.00" ended="592.00" delay="200.00" busStop="S4" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.1" type="DEFAULT_RAILTYPE" lane="E1_0" pos="500.00" parking="0" started="494.00" ended="724.00" delay="414.00" busStop="S2" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.1" type="DEFAULT_RAILTYPE" lane="E2_0" pos="500.00" parking="0" started="795.00" ended="825.00" delay="414.00" busStop="S3" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.3" type="DEFAULT_RAILTYPE" lane="E0_0" pos="500.00" parking="0" started="827.00" ended="857.00" delay="408.00" busStop="S1" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.1" type="DEFAULT_RAILTYPE" lane="E3_0" pos="500.00" parking="0" started="896.00" ended="926.00" delay="414.00" busStop="S4" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.2" type="DEFAULT_RAILTYPE" lane="E1_0" pos="500.00" parking="0" started="828.00" ended="1058.00" delay="628.00" busStop="S2" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.2" type="DEFAULT_RAILTYPE" lane="E2_0" pos="500.00" parking="0" started="1129.00" ended="1159.00" delay="628.00" busStop="S3" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.4" type="DEFAULT_RAILTYPE" lane="E0_0" pos="500.00" parking="0" started="1161.00" ended="1191.00" delay="622.00" busStop="S1" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.2" type="DEFAULT_RAILTYPE" lane="E3_0" pos="500.00" parking="0" started="1230.00" ended="1260.00" delay="628.00" busStop="S4" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.3" type="DEFAULT_RAILTYPE" lane="E1_0" pos="500.00" parking="0" started="1162.00" ended="1392.00" delay="842.00" busStop="S2" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.3" type="DEFAULT_RAILTYPE" lane="E2_0" pos="500.00" parking="0" started="1463.00" ended="1493.00" delay="842.00" busStop="S3" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.3" type="DEFAULT_RAILTYPE" lane="E3_0" pos="500.00" parking="0" started="1564.00" ended="1594.00" delay="842.00" busStop="S4" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.4" type="DEFAULT_RAILTYPE" lane="E1_0" pos="500.00" parking="0" started="1496.00" ended="1726.00" delay="1056.00" busStop="S2" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.4" type="DEFAULT_RAILTYPE" lane="E2_0" pos="500.00" parking="0" started="1797.00" ended="1827.00" delay="1056.00" busStop="S3" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+    <stopinfo id="f_0.4" type="DEFAULT_RAILTYPE" lane="E3_0" pos="500.00" parking="0" started="1898.00" ended="1928.00" delay="1056.00" busStop="S4" initialPersons="0" loadedPersons="0" unloadedPersons="0" initialContainers="0" loadedContainers="0" unloadedContainers="0" blockedDuration="0.00"/>
+</stops>

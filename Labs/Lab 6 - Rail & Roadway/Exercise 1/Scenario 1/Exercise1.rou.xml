@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-02T20:02:12.279116-05:00 by Eclipse SUMO netedit 1.27.1
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <!-- Vehicles, persons and containers (sorted by depart) -->
+    <flow id="f_0" type="DEFAULT_RAILTYPE" begin="0.00" end="600.00" period="120" from="E0" to="E4" via="E1 E2 E3">
+        <stop trainStop="S1" duration="30.00" until="89.00"/>
+        <stop trainStop="S2" duration="30.00" until="190.00"/>
+        <stop trainStop="S3" duration="30.00" until="291.00"/>
+        <stop trainStop="S4" duration="30.00" until="392.00"/>
+    </flow>
+</routes>

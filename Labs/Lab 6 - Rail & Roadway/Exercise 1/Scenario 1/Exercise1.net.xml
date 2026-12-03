@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-02T19:40:33.066114-05:00 by Eclipse SUMO netedit 1.27.1
+<neteditConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/neteditConfiguration.xsd">
+
+    <input>
+        <sumocfg-file value="C:\Users\nicoj\Documents\Repositories\4SC3\Labs\Lab 6 - Rail &amp; Roadway\Exercise 1\Exercise1.sumocfg"/>
+        <route-files value="C:\Users\nicoj\Documents\Repositories\4SC3\Labs\Lab 6 - Rail &amp; Roadway\Exercise 1\Exercise1.rou.xml"/>
+        <sumo-net-file value="C:\Users\nicoj\Documents\Repositories\4SC3\Labs\Lab 6 - Rail &amp; Roadway\Exercise 1\Exercise1.net.xml"/>
+    </input>
+
+    <output>
+        <output-file value="C:\Users\nicoj\Documents\Repositories\4SC3\Labs\Lab 6 - Rail &amp; Roadway\Exercise 1\Exercise1.net.xml"/>
+    </output>
+
+    <processing>
+        <geometry.min-radius.fix.railways value="false"/>
+        <geometry.avoid-overlap value="false"/>
+        <geometry.max-grade.fix value="false"/>
+        <offset.disable-normalization value="true"/>
+    </processing>
+
+    <junctions>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+    <netedit>
+        <new-network value="false"/>
+    </netedit>
+
+</neteditConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" avoidOverlap="0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="-100.00,0.00,2400.00,0.00" origBoundary="-10000000000.00,-10000000000.00,10000000000.00,10000000000.00" projParameter="!"/>
+
+    <edge id=":S1_0" function="internal">
+        <lane id=":S1_0_0" index="0" allow="tram rail_urban rail rail_electric rail_fast cable_car subway" speed="11.11" length="0.10" shape="400.00,-1.60 400.00,-1.60"/>
+    </edge>
+    <edge id=":S2_0" function="internal">
+        <lane id=":S2_0_0" index="0" allow="tram rail_urban rail rail_electric rail_fast cable_car subway" speed="11.11" length="0.10" shape="900.00,-1.60 900.00,-1.60"/>
+    </edge>
+    <edge id=":S3_0" function="internal">
+        <lane id=":S3_0_0" index="0" allow="tram rail_urban rail rail_electric rail_fast cable_car subway" speed="11.11" length="0.10" shape="1400.00,-1.60 1400.00,-1.60"/>
+    </edge>
+    <edge id=":S4_0" function="internal">
+        <lane id=":S4_0_0" index="0" allow="tram rail_urban rail rail_electric rail_fast cable_car subway" speed="11.11" length="0.10" shape="1900.00,-1.60 1900.00,-1.60"/>
+    </edge>
+
+    <edge id="E0" from="J0" to="S1" priority="-1">
+        <lane id="E0_0" index="0" allow="tram rail_urban rail rail_electric rail_fast cable_car subway" speed="11.11" length="500.00" shape="-100.00,-1.60 400.00,-1.60"/>
+    </edge>
+    <edge id="E1" from="S1" to="S2" priority="-1">
+        <lane id="E1_0" index="0" allow="tram rail_urban rail rail_electric rail_fast cable_car subway" speed="11.11" length="500.00" shape="400.00,-1.60 900.00,-1.60"/>
+    </edge>
+    <edge id="E2" from="S2" to="S3" priority="-1">
+        <lane id="E2_0" index="0" allow="tram rail_urban rail rail_electric rail_fast cable_car subway" speed="11.11" length="500.00" shape="900.00,-1.60 1400.00,-1.60"/>
+    </edge>
+    <edge id="E3" from="S3" to="S4" priority="-1">
+        <lane id="E3_0" index="0" allow="tram rail_urban rail rail_electric rail_fast cable_car subway" speed="11.11" length="500.00" shape="1400.00,-1.60 1900.00,-1.60"/>
+    </edge>
+    <edge id="E4" from="S4" to="J5" priority="-1">
+        <lane id="E4_0" index="0" allow="tram rail_urban rail rail_electric rail_fast cable_car subway" speed="11.11" length="500.00" shape="1900.00,-1.60 2400.00,-1.60"/>
+    </edge>
+
+    <junction id="J0" type="dead_end" x="-100.00" y="0.00" incLanes="" intLanes="" shape="-100.00,0.00 -100.00,-3.20"/>
+    <junction id="J5" type="dead_end" x="2400.00" y="0.00" incLanes="E4_0" intLanes="" shape="2400.00,-3.20 2400.00,0.00"/>
+    <junction id="S1" type="rail_signal" x="400.00" y="0.00" incLanes="E0_0" intLanes=":S1_0_0" shape="400.00,0.00 400.00,-3.20 400.00,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="S2" type="rail_signal" x="900.00" y="0.00" incLanes="E1_0" intLanes=":S2_0_0" shape="900.00,0.00 900.00,-3.20 900.00,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="S3" type="rail_signal" x="1400.00" y="0.00" incLanes="E2_0" intLanes=":S3_0_0" shape="1400.00,0.00 1400.00,-3.20 1400.00,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+    <junction id="S4" type="rail_signal" x="1900.00" y="0.00" incLanes="E3_0" intLanes=":S4_0_0" shape="1900.00,0.00 1900.00,-3.20 1900.00,0.00">
+        <request index="0" response="0" foes="0" cont="0"/>
+    </junction>
+
+    <connection from="E0" to="E1" fromLane="0" toLane="0" via=":S1_0_0" tl="S1" linkIndex="0" dir="s" state="O"/>
+    <connection from="E1" to="E2" fromLane="0" toLane="0" via=":S2_0_0" tl="S2" linkIndex="0" dir="s" state="O"/>
+    <connection from="E2" to="E3" fromLane="0" toLane="0" via=":S3_0_0" tl="S3" linkIndex="0" dir="s" state="O"/>
+    <connection from="E3" to="E4" fromLane="0" toLane="0" via=":S4_0_0" tl="S4" linkIndex="0" dir="s" state="O"/>
+
+    <connection from=":S1_0" to="E1" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":S2_0" to="E2" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":S3_0" to="E3" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from=":S4_0" to="E4" fromLane="0" toLane="0" dir="s" state="M"/>
+
+</net>
